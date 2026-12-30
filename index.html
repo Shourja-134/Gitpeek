@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore GitHub profiles and public repositories.">
+
+    <title>GitHub Profile Explorer</title>
+
+    <!-- CSS linking -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="responsiveness" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>GitHub Profile Explorer</h1>
+        <p>Discover GitHub users and their repositories.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <h2>Search GitHub Profile</h2>
+
+            <form id="search-form">
+
+                <label for="username">Enter GitHub Username</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="e.g. octocat-152"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="search-button">
+                <b>Search</b>
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Loading Message -->
+        <div id="loading" class="loading" hidden>
+            <p>Loading profile...</p>
+        </div>
+
+        <!-- Error Message -->
+        <div id="error-message" class="error-message" role="alert" hidden>
+            <p>User not found. Please check the username.</p>
+        </div>
+
+        <!-- Profile Section -->
+        <section id="profile-section" class="profile-section" hidden>
+
+            <div class="profile-card">
+
+                <img
+                    id="profile-image"
+                    src=""
+                    alt="GitHub Profile Picture"
+                >
+
+                <div class="profile-info">
+
+                    <h2 id="profile-name">User Name</h2>
+
+                    <a
+                        id="profile-username"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        @username
+                    </a>
+
+                    <p id="profile-bio">User bio will appear here.</p>
+
+                    <div class="profile-stats">
+
+                        <p>
+                            Followers:
+                            <span id="followers">0</span>
+                        </p>
+
+                        <p>
+                            Following:
+                            <span id="following">0</span>
+                        </p>
+
+                        <p>
+                            Public Repositories:
+                            <span id="repo-count">0</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Repository Section -->
+        <section id="repositories-section" class="repositories-section" hidden>
+
+            <h2>Public Repositories</h2>
+
+            <div id="repositories-container" class="repositories-container">
+
+                <!-- Repository cards will be inserted using JavaScript -->
+
+            </div>
+
+            <p id="empty-repositories" hidden>
+                This user has no public repositories.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Built with HTML, CSS, JavaScript and GitHub API.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
